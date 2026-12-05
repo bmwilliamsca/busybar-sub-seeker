@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "app.bmwilliamsca.sub-seeker",
+  "name": "Sub-Seeker",
+  "version": "0.1.0",
+  "api_version": "27.12.0",
+  "description": "Pilot a pixel submarine through tight caverns with the wheel, dodging hazards to beat your high score.",
+  "author": "bmwilliamsca"
+}

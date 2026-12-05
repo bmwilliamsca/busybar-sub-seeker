@@ -1,0 +1,31 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "difficulty": {
+      "type": "enum",
+      "label": "Difficulty",
+      "default": "normal",
+      "options": [
+        { "value": "easy", "label": "Easy" },
+        { "value": "normal", "label": "Normal" },
+        { "value": "hard", "label": "Hard" }
+      ]
+    },
+    "invert_wheel": {
+      "type": "boolean",
+      "label": "Invert wheel",
+      "default": false
+    },
+    "theme": {
+      "type": "enum",
+      "label": "Color theme",
+      "default": "classic",
+      "options": [
+        { "value": "classic", "label": "Classic" },
+        { "value": "lava", "label": "Lava" },
+        { "value": "neon", "label": "Neon" }
+      ]
+    }
+  }
+}
